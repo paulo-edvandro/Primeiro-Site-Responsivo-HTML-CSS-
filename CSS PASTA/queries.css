@@ -1,0 +1,411 @@
+@media (max-width: 84em) {
+
+.hero {
+
+    max-width: 120rem;
+
+}
+
+.titulo-primario{
+
+    font-size: 4.4rem;
+}
+
+.galeria{
+    grid-template-columns: repeat(2, 1fr);
+}
+
+
+}
+
+@media (max-width: 75em) {
+
+html {
+
+font-size: 56.25% ;
+
+}
+
+.titulo-secundario {
+font-size: 3.6rem;
+
+
+}
+
+.titulo-terciario {
+
+font-size: 2.4rem;
+
+}
+
+.grid {
+
+    column-gap: 4.8rem;
+    row-gap: 6.4rem
+}
+
+.header {
+
+    padding: 0 3.2rem ;
+}
+
+.hero {
+
+gap: 4.8rem;
+
+}
+
+.lista-principal {
+
+
+    gap:3.2rem
+}
+
+.div-titulo-e-testemunho {
+
+    padding: 9.6rem 3.2rem ;
+}
+
+}
+
+
+@media (max-width: 59.5em) {
+
+html {
+
+    font-size: 50%;
+}
+
+.hero {
+
+grid-template-columns: 1fr;
+padding: 0 8rem;
+gap: 6.4rem;
+
+}
+
+.a{
+
+    max-width: 60%;
+    
+}
+
+.hero-text,.hero-img-box {
+
+text-align: center;
+
+}
+
+.texto-varias-imagens{
+
+    justify-content: center;
+    margin-top: 3.2rem;
+
+}
+
+.imagens-in img {
+
+height: 2.4rem;
+
+}
+
+.passo-numero {
+
+font-size: 7.4rem ;
+
+}
+
+.meals-text{
+
+    padding: 2.4rem 3.2rem 3.2rem 3.2rem;
+
+}
+
+.section-testemunhos {
+
+
+    grid-template-columns: 1fr;
+
+}
+
+.galeria {
+
+
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.cta {
+
+    grid-template-columns: 3fr 2fr ;
+
+}
+
+.cta-form{ 
+
+    grid-template-columns: 1fr;
+}
+
+.cta-form .botao-cta {
+
+    margin-top: 1.2rem;
+}
+
+
+.botao-nav-cel {
+
+    display: flex;
+    z-index: 99;
+   
+}
+
+.lista-princi{
+
+    position: absolute;
+    left:0;
+    top:0;
+    background-color: rgba(255, 255, 255, 0.945);
+    width: 100%;
+    height: 100vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+
+
+    /*display: none;*/
+    opacity: 0;
+
+    transition: all 0.4s ease-in;
+    pointer-events: none;
+    visibility: hidden;
+    transform: translateX(100%) ;
+
+
+}
+
+.lista-principal {
+
+    flex-direction: column;
+    gap: 4.8rem
+}
+
+.botao-nav-header:link, .botao-nav-header:visited{
+
+font-size: 3rem;
+
+}
+
+.nav-open .lista-princi {
+
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+    transform: translateX(0);
+
+
+
+}
+
+.nav-open ion-icon[name="close-outline"] {
+
+    display: block;
+    
+    }
+
+    .nav-open ion-icon[name="menu-outline"] {
+
+        display: none;
+        
+        }
+
+        @media (max-width: 44em) {
+
+.grid-4-cols, .grid-3-cols {
+
+    grid-template-columns: repeat(2, 1fr);
+
+}
+
+.diets {
+
+    grid-column: 1/-1;
+    justify-self: center;
+
+}
+
+.titulo-secundario{ 
+
+    margin-bottom: 4.8rem;
+}
+
+.tabela {
+
+    width: 100%;
+}
+
+   .grid-footer {
+
+            grid-template-columns: repeat(6, 1fr);
+        }
+
+
+        .logo-col {
+
+
+           grid-row: 2/3;
+           grid-column: 1/2;
+
+        }
+
+        .endereço-col {
+
+
+grid-column: 2/3 ;
+grid-row: 2/3 ;
+        }
+
+
+
+        .endereço-col, .logo-col {
+
+
+            grid-column: span 3;
+            
+                    }
+
+                    .nav-col {
+
+
+                       grid-column: span 2;
+                       margin-bottom: 3.2rem;
+                    }
+
+
+
+        }
+
+        @media(max-width: 34.5em) {
+
+
+
+            .grid-4-cols, .grid-2-cols, .grid-3-cols {
+
+                grid-template-columns: repeat(1, 1fr);
+            
+            }
+
+            .grid {
+
+                row-gap: 4.8rem;
+            }
+
+            .passo-text {
+
+                
+
+
+
+
+            }
+
+
+            .passo-img-mudança1 {
+
+                grid-row: 1/2;
+
+
+                
+            }
+            .passo-img{
+
+width: 100%;
+
+            }
+            .passo-img-mudança3 {
+
+                grid-row: 5/6;
+
+            }
+
+            .hero {
+
+                padding: 0 3.2rem;
+            }
+
+            .section-hero{
+
+                padding: 2.4rem 0 6.4rem 0;
+
+            }
+
+
+            
+.botao-cta, .botao:link, .botao:visited {
+
+   
+
+padding: 2.4rem 1.6rem;
+
+}
+
+
+.a{
+
+    max-width: 80%;
+    
+}
+
+.imagens-in img{
+
+    height: 1.4rem;
+
+
+}
+
+.passo-img{
+
+transform: translateY(3rem);
+}
+
+.galeria{
+
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem;
+    padding: 1.2rem;
+}
+
+.cta {
+
+    
+    grid-template-columns: 1fr ;
+
+    
+    }
+
+    .cta-img {
+
+height: 32rem;
+grid-row: 1;
+     }
+
+     .text-cta{ 
+
+        padding: 3.2rem;
+
+
+
+     }
+
+
+
+
+
+
+
+
+           
+        }
+
+     
+
+}
+

@@ -1,0 +1,991 @@
+*{margin:0;
+padding: 0;
+box-sizing: border-box;}
+
+html{
+
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: "Rubik", sans-serif ;
+    line-height: 1;
+    font-weight: 400;
+    color: #555;
+    overflow-x: hidden;
+}
+
+
+/****************/
+
+/*HEADER /*
+
+/****************/
+
+
+
+.imagem-header {
+
+    height: 2.2rem;
+    
+}
+
+.header {
+
+background-color: #fdf2e9;
+display: flex;
+align-items: center;
+justify-content: space-between;
+height: 9.6rem;
+padding: 0 4.8rem;
+position: relative;
+}
+   
+/****************/
+
+/*NAVIGATION /*
+
+/****************/
+.lista-principal {
+
+list-style: none;
+display:flex;
+gap:4.8rem;
+align-items: center;
+}
+
+.botao-nav-header:link, .botao-nav-header:visited{
+display: inline-block;
+text-decoration: none;
+font-size: 1.8rem;
+color :#333;
+font-weight: 500;
+transition: all 0.2s;
+
+
+
+}
+
+.botao-nav-header:hover, .botao-nav-header:active{
+
+  
+    color :#cf711f;
+    
+    }
+
+.botao-açao-header.botao-nav-header:link, .botao-açao-header.botao-nav-header:visited{
+
+        
+        padding: 1.2rem 2.4rem;
+        border-radius: 0.9rem;
+        color:#fff;
+        background-color: #e67e22;
+        
+        
+        
+        
+        }
+        
+.botao-açao-header.botao-nav-header:hover, .botao-açao-headerbotao-nav-header:active{
+        
+         background-color: #cf711f
+            
+            }
+
+        
+
+/****************/
+
+/*HERO /*
+
+/****************/
+
+.hero{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 130rem;
+    margin: 0 auto;
+    align-items: center;
+    gap:9.6rem;
+    padding: 0 3.2rem;
+   
+}
+
+.a{
+
+    max-width: 100%;
+    
+}
+
+
+
+
+.hero-descriçao {
+
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 4.8rem;
+}
+
+
+
+.section-hero {
+
+    background-color: #fdf2e9;
+    padding: 4.8rem 0 9.6rem 0;
+}
+
+
+
+
+.varias-imagens { 
+
+width: 4.8rem;
+height: 4.8rem;
+border-radius: 50%;
+margin-right: -1.6rem;
+border: 3px solid #fdf2e9
+
+
+}
+
+.texto-varias-imagens {
+
+   
+  display: flex;
+  align-items: center;
+  margin-top: 8rem;
+  gap:1.6rem;
+ 
+}
+
+.div-varias-imagens {
+
+    display: flex;
+    
+}
+
+.div-varias-imagens img:last-child {
+
+
+    margin: 0;
+}
+
+
+.texto-varias-imagens p span{
+
+font-size: 2rem;
+font-weight: 700;
+color:#cf711f;
+
+}
+
+.texto-varias-imagens p {
+
+    font-size: 1.8rem;
+    font-weight: 600;
+    
+    
+    }
+
+/****************/
+
+/*Feature in/*
+
+/****************/
+
+.titulo-feature-in{
+
+font-size: 1.4rem;
+text-transform: uppercase;
+letter-spacing: 0.75px;
+font-weight: 500;
+text-align: center;
+margin-bottom: 2.4rem;
+color:#888;
+
+
+
+}
+
+
+.imagens-in {
+
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 3rem;
+flex-wrap: wrap;
+
+
+}
+
+.section-in{
+
+    padding: 2.8rem 0 4.8rem 0;
+
+}
+.imagens-in img {
+
+
+    height: 3.2rem;
+    filter: brightness(0);
+    opacity: 60%;
+
+
+}
+
+
+
+
+/****************/
+
+/*HOW IT WORKS SECTION/*
+
+/****************/
+
+.section-how  {
+
+padding: 9.6rem 0;
+
+}
+
+.imagem-how {
+
+    width: 35%;
+    z-index: 1;
+}
+
+.passo-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    
+   
+}
+
+.passo-img::before{
+
+    width: 60%;
+    padding-bottom: 60%;
+    border-radius: 50% ;
+    content:"";
+    display: block;
+    position: absolute;
+    right: 50%;
+    top: 50%;
+    transform: translate(50%,-50%);
+    z-index: -1;
+    background-color: #fdf2e9;
+
+   
+}
+
+.passo-img::after{
+
+    width: 45%;
+    padding-bottom: 45%;
+    border-radius: 50% ;
+    content:"";
+    display: block;
+    position: absolute;
+    right: 50%;
+    top: 50%;
+    transform: translate(50%,-50%);
+    z-index: 0;
+    background-color: #fae5d3;
+   
+}
+
+
+.oiu{
+
+    width: 100%;
+    background-color: #e67e22;
+    height: 100%;
+
+}
+
+.passo-numero {
+
+    font-size: 8.6rem;
+    font-weight: 600;
+    color: #ccc;
+    margin-bottom: 1.2rem;
+
+}
+
+.passo-descriçao {
+
+font-size: 1.8rem;
+line-height: 1.8;
+
+}
+
+/****************/
+
+/*MEALS/*
+
+/****************/
+
+.section-meals {
+
+ padding: 9.6rem 0;
+
+}
+
+.meals img{ 
+
+ width: 100%;
+    
+}
+
+.p-titulo1{ 
+
+font-size: 2.4rem;
+color: #333;
+font-weight: 600;
+margin-bottom: 3.2rem;
+}
+
+.titulo-meals {
+
+   text-align: center;
+}
+
+.meals ul {
+
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.meals ul li{
+
+font-size: 1.8rem;
+display: flex;
+align-items: center;
+gap:1.6rem;
+
+}
+
+.meals ul li ion-icon {
+
+    height: 2.4rem;
+    width: 2.4rem;
+    color:#cf711f
+}
+
+.tag {
+
+    color:#333;
+    display: inline-block;
+    background-color: #51cf66;
+    text-transform: uppercase;
+    padding: 0.4rem 0.8rem;
+    border-radius: 100px ;
+    font-size: 1.2rem;
+    font-weight: 600;
+
+}
+
+.tag2{
+background-color: #94d82d;
+}
+
+.tag3 {
+
+    background-color:#ffd43b
+}
+
+.meals-tag {
+
+    margin-bottom: 1.2rem;
+    display: flex;
+    gap: 0.5rem
+}
+
+.meals {
+border-radius: 12px;
+box-shadow: 0 2.4rem 4.8rem rgba(0,0,0,0.075);
+overflow: hidden;
+transition: all 0.35s;
+
+
+}
+
+.meals:hover {
+
+    transform: translate(0, -2rem);
+    box-shadow: 0 3.2rem 6.4rem rgba(0,0,0,0.06);
+
+}
+
+.meals-text {
+
+    padding: 3.2rem 4.8rem 4.8rem 4.8rem;
+}
+
+
+
+.list-diets {
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.list-diets li {
+
+   display: flex;
+   align-items: center;
+   gap: 1.6rem;
+   list-style: none;
+   font-size: 1.8rem;
+   line-height: 1.2;
+    
+    }
+
+.list-diets li ion-icon {
+
+width: 3rem;
+height: 3rem;
+color: #cf711f;
+
+}
+
+.diets-link {
+
+    text-align: center;
+
+}
+
+.diets-link a:link, .diets-link a:visited {
+
+color: #e67e22;
+font-size: 1.8rem;
+border-bottom: 1px solid currentColor;
+text-decoration: none ;
+padding-bottom: 2px;
+transition: all 0.212s;
+
+
+}
+
+.diets-link a:hover, .diets-link a:active {
+
+    color: #cf711f;
+    border-bottom: 1px solid transparent;   
+}
+
+/****************/
+
+/*TESTEMUNHOS/*
+
+/****************/
+
+
+.section-testemunhos {
+
+
+background-color: #fdf2e9;
+display: grid;
+grid-template-columns: 55fr 45fr ;
+align-items: center;
+
+
+
+}
+
+
+.testemunhos figure img {
+
+width: 6.4rem;
+border-radius: 50%;
+margin-bottom: 1.2rem;
+
+}
+
+
+.testemunhos figure blockquote {
+
+font-size: 1.8rem;
+line-height: 1.8;
+margin-bottom: 1.6rem;
+}
+
+.testemunhos figure p {
+
+font-size: 1.6rem;
+color: #6f6f6f;
+
+
+}
+
+.testemunhos {
+
+    display: grid;
+    row-gap: 4.8rem;
+    column-gap: 8rem;
+}
+
+.galeria figure img{
+    
+    display: block;
+    width: 100%;
+    transition: all 0.4s;
+
+}
+
+.galeria figure img:hover{
+    
+ transform: scale(1.1);
+
+}
+
+.galeria figure{
+    
+    overflow: hidden;
+
+   }
+
+.galeria{
+    display: grid ;
+    gap: 1.6rem;
+    padding: 1.6rem;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+
+.div-titulo-e-testemunho {
+
+    padding: 9.6rem;
+}
+
+
+/****************/
+
+/*PRICING + FEATURE BOX/*
+
+/****************/
+
+
+.section-pricing {
+
+padding: 9.6rem 0;
+
+
+}
+
+
+.preços {
+
+    position: relative;
+    text-align: center;
+    margin-bottom: 4.8rem;
+    
+
+}
+
+.titulo-price {
+
+font-size: 6.2rem;
+font-weight: 600;
+color:#333;
+margin-bottom: 1.6rem;
+
+}
+
+
+.titulo-price span {
+
+font-size: 3rem;
+font-weight: 500;
+margin-right: 0.8rem;
+
+
+}
+
+.text-price {
+
+font-size: 1.6rem;
+line-height: 1.6;
+color:#6f6f6f
+
+
+}
+
+
+
+
+.list-prices {
+
+
+ margin-bottom: 4.8rem;
+
+}
+
+.preços .variaçao-sub {
+
+color:#cf711f ;
+font-weight: 600;
+font-size: 2rem;
+text-transform: uppercase;
+letter-spacing: 0.75;
+margin-bottom: 3.2rem;
+
+}
+
+
+.botao-price{
+
+    text-align: center;
+    margin-bottom: 4.8rem;
+}
+
+
+.tabela {
+
+background-color: #fdf2e9;
+padding: 4.8rem;
+border-radius: 12px ;
+width: 75%;
+
+}
+
+.tabela1 {
+
+    justify-self: flex-end;
+    background: none;
+    border: 2px solid #fdf2e9;
+    padding: 4.6rem;
+
+
+    
+    }
+
+    .tabela2 {
+        position: relative;
+        overflow: hidden;
+
+
+    }
+    
+
+    .tabela2::after {
+
+content: "Best value";
+position: absolute;
+top:6%;
+right: -18%;
+transform: rotate(45deg);
+text-transform: uppercase;
+font-size: 1.4rem;
+font-weight: 700;
+background-color: #ffd43b ;
+padding: 0.8rem 8rem;
+color:#333;
+
+    }
+
+
+
+.feature-description {
+
+    font-size: 1.8rem;
+    line-height: 1.8;
+
+}
+
+
+.feature-title {
+
+    font-size: 2.4rem;
+    color:#333;
+    font-weight: 700;
+    margin-bottom: 1.6rem;
+}
+
+
+.feature ion-icon {
+
+color:#e67e22;
+height: 3.2rem;
+width: 3.2rem;
+background-color: #fdf2e9;
+margin-bottom: 3.2rem ;
+border-radius: 50%;
+padding: 1.6rem;
+
+
+}
+
+.plan-details aside {
+
+
+font-size: 1.6rem;
+line-height: 1.6;
+text-align: center;
+margin-bottom: 9.6rem;
+
+
+
+
+}
+
+
+/****************/
+
+/* CALL TO ACTION
+
+/****************/
+
+.section-cta {
+
+padding: 4.8rem 0 12.8rem 0;
+}
+
+.cta {
+
+display: grid;
+grid-template-columns: 2fr 1fr ;
+box-shadow: 0 2.4rem 4.8rem rgba(o,0,0,0.15);
+border-radius: 12px;
+background-image: linear-gradient(to right bottom,#e67e22, #eb984e);
+overflow: hidden;
+}
+
+.cta-img {
+
+   background-image: linear-gradient(to right bottom,rgba(238, 152, 77, 0.35),rgba(230, 125, 34, 0.35)), url(../galeria/eating.jpg);
+   background-size: cover;
+   background-position: center;
+}
+
+.text-cta{
+
+   color: #45260a;
+   padding: 4.8rem 6.4rem 6.4rem 6.4rem;
+}
+
+
+.cta .titulo-secundario{
+
+    color: #45260a;
+    margin-bottom: 3.2rem;
+
+}
+
+.p-cta {
+
+    font-size: 1.8rem;
+    line-height: 1.8;
+    margin-bottom: 4.8rem;
+
+}
+
+
+.cta-form{
+
+display: grid;
+grid-template-columns: 1fr 1fr;
+column-gap: 3.2rem;
+row-gap:2.4rem;
+
+}
+
+.cta-form label{
+
+
+display: block;
+font-size:1.6rem ;
+font-weight: 500;
+margin-bottom: 1.2rem;
+
+}
+
+.cta-form input, .cta-form select{
+
+width: 100%;
+padding:1.2rem;
+font-size: 1.8rem;
+font-family: inherit;
+color:inherit;
+border:none;
+background-color: #fdf2e9;
+border-radius: 9px;
+box-shadow: 0 1px 2px rgba(0,0,0,0.1) ;
+
+}
+
+
+
+.cta-form input::placeholder {
+
+    color:#aaa;
+
+
+
+}
+
+/* GERAL */
+*:focus{
+outline: none;
+box-shadow: 0 0 0 8px rgba(230, 125, 34, 0.507);
+
+}
+/* GERAL */
+
+.cta *:focus{
+    outline: none;
+    box-shadow: 0 0 0 8px rgba(253, 242, 233, 0.493);
+    
+    }
+
+
+
+/****************/
+
+/* FOOTER
+
+/****************/
+
+footer {
+
+    padding: 12.8rem 0;
+    border-top: 1px solid #eee;
+}
+
+.footer-cabeçalho {
+
+font-size: 1.8rem;
+font-weight: 500;
+margin-bottom: 4rem;
+}
+
+.link-footer-div{
+
+ list-style: none;
+ display: flex;
+gap: 2.4rem;
+flex-direction: column;
+
+}
+
+.link-footer:link, .link-footer:visited{
+
+ font-size: 1.6rem;
+ font-weight: 500;
+ text-decoration: none;
+ color:#767676;
+ transition: all 0.3s
+    
+   }
+
+   .link-footer:hover, .link-footer:active{
+
+ color: #555;
+        
+      }
+
+      .redes-sociais{ 
+
+        display: flex;
+        list-style: none;
+        gap: 2.4rem;
+        margin-bottom: auto;
+        
+      }
+
+
+      .redes-sociais ion-icon {
+
+        height: 2.4rem;
+        width: 2.4rem;
+      }
+
+      .img-footer {
+        margin-bottom: 3.2rem;
+
+
+      }
+
+      .copyright {
+
+        font-size: 1.4rem;
+        color:#767676;
+        line-height: 1.6 ;
+        justify-self: flex-end;
+        }
+
+        .logo-col {
+
+
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        .endereço-col .endereço{
+            font-style: normal;
+            font-size: 1.6rem;
+            line-height: 1.6;
+        }
+        .endereço-col .endereço p {
+
+
+            margin-bottom: 2.4rem;
+
+
+        }
+
+        .grid-footer {
+
+            grid-template-columns: 1.5fr 1.5fr 1fr 1fr 1fr;
+        }
+
+
+
+       
+ /****************/
+
+/* MENU MOBILE NAV
+
+/****************/
+
+.botao-nav-cel {
+
+    border: none;
+    background:none;
+    cursor: pointer;
+    display: none;
+
+}
+
+.botao-nav-cel ion-icon {
+
+height: 4.8rem ;
+width: 4.8rem;
+color: #333;
+
+}
+
+.botao-nav-cel ion-icon[name="close-outline"] {
+
+display: none;
+
+}
+
+
+
+        
+       
+
+  
