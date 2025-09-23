@@ -6,9 +6,10 @@ Este é o meu primeiro projeto completo na programação em geral, focado nos fu
 
 ## Preview
 
-<img width="1362" height="595" alt="Captura de tela 2025-09-19 024810" src="https://github.com/user-attachments/assets/f106ff56-551c-4441-a09d-2ab39e9cfda4" />
-
-<img width="1359" height="718" alt="Captura de tela 2025-09-20 003339" src="https://github.com/user-attachments/assets/632c3146-6333-4345-a214-c93ad23b6a86" />
+<p align="center">
+<img width="70%" alt="Captura de tela 2025-09-19 024810" src="https://github.com/user-attachments/assets/4b91d4db-84f0-40bc-a7c9-9fc4e3f7e1c0" />
+<img width="25%" alt="Captura de tela 2025-09-20 003339" src="https://github.com/user-attachments/assets/2bb5fc50-4f18-4bd7-82e8-1264a4177e5a" />
+</p>
 
 O projeto tem como objetivo criar um site estático e responsivo que se adapta a diferentes tamanhos de tela, como desktop, tablet e mobile.
 
